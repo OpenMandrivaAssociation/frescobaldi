@@ -3,8 +3,8 @@
 
 Summary:	A LilyPond sheet music editor
 Name:	frescobaldi
-Version:	4.0.7
-Release:	2
+Version:	4.0.8
+Release:	1
 License:	GPLv2+
 Group:	Graphical desktop/KDE
 Url:		https://www.frescobaldi.org/
